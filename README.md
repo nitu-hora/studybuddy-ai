@@ -4,9 +4,13 @@
 
 Built as a RAG (Retrieval-Augmented Generation) pipeline over the lecture material of the IIT Kharagpur Gen AI and Agentic AI course. Free tools only. Pilot scale: it is hosted free on Streamlit Community Cloud for a small group of students, so it works even when my laptop is off.
 
-**Demo (47 s):** click the picture to watch the video.
+**Demo (47 s):** 
 
-[![StudyBuddy AI demo video](docs/demo_thumbnail.png)](docs/demo.mp4)
+
+
+https://github.com/user-attachments/assets/71b37269-0d02-4b25-807c-25b372ed04bf
+
+
 
 > Planned work and decisions: [ROADMAP.md](ROADMAP.md). Measured results and findings: [evaluation_notes.md](evaluation_notes.md).
 
