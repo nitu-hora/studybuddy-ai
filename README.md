@@ -37,7 +37,7 @@ A normal chatbot doesn't know our lectures, so its answers use different terms a
 | Short requests like "give me an example with code" keep the previous topic | Working |
 | Fallback to a second model when the free-tier limit is hit | Working |
 | Answer cache for repeated first questions (clears itself when the code or index changes) | Working |
-| Lectures 1 to 18 and the Assignment 3 starter notebook indexed | Done (4,170 chunks) |
+| Lectures 1 to 22 and the Assignment 3 starter notebook indexed | Done (5,444 chunks) |
 | Quiz mode, Telegram bot, larger pilot | Future work |
 
 ---
@@ -52,7 +52,7 @@ flowchart TD
     B --> C[Drop reading lists and pre-reads]
     C --> D[Split into chunks of 800 characters or less]
     D --> E[Turn each chunk into a vector<br/>all-MiniLM-L6-v2]
-    E --> F[(ChromaDB<br/>4,170 chunks)]
+    E --> F[(ChromaDB<br/>5,444 chunks)]
 ```
 
 **Part 2. Answer a question (every time a student asks)**

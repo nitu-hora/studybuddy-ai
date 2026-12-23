@@ -26,3 +26,5 @@ src/ingest/probe_docx.py
 .streamlit/secrets.toml
 space_deploy/
 make_space_folder.ps1
+
+studybuddy_db_*/
