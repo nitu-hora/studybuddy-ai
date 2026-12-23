@@ -1,6 +1,7 @@
-chromadb
+chromadb==1.5.9
 openai
 python-dotenv
 python-docx
 streamlit
 huggingface_hub
+tokenizers<1.0   # tokenizers 1.0 removed enable_truncation, which ChromaDB's embedding model needs
